@@ -1,0 +1,16 @@
+[package]
+name = "rustos-tty"
+version = "0.1.0"
+edition = "2021"
+description = "RustOS terminal: line discipline + VT escape handling (SGR colours, clear screen, cursor movement, erase line) over a rustos-fb framebuffer. no_std, host-testable."
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "rustos_tty"
+path = "src/lib.rs"
+
+[dependencies]
+rustos-fb = { path = "../rustos-fb" }
+
+[profile.dev]
+panic = "abort"
